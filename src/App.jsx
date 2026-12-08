@@ -116,7 +116,7 @@ export default function App() {
       </main>
 
       <footer className="wrap foot">
-        Open source · <a href="https://github.com/nguyenhuuthang1206-byte/multichain-swap-hub">GitHub</a> · Not financial advice.
+        Open source · <a href="https://github.com/nguyenhuuthang1206-byte/multichain-swap-hub" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://solana-depin-blinks.pulse-x402-gateway.workers.dev/" target="_blank" rel="noreferrer">Solana DePIN Blink</a> · <a href="https://t.me/akepo_depin_bot" target="_blank" rel="noreferrer">DePIN Telegram Bot</a> · <a href="https://pulse-x402-gateway.pulse-x402-gateway.workers.dev/" target="_blank" rel="noreferrer">x402 API</a> · Not financial advice.
       </footer>
     </>
   );
