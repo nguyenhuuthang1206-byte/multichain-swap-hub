@@ -108,7 +108,7 @@ export default function App() {
             <dt>Who holds my funds?</dt>
             <dd>You do. The widget builds the transaction and your wallet signs it; nothing passes through this site.</dd>
             <dt>What does it cost?</dt>
-            <dd>Network gas, the DEX or bridge fee shown in the quote, and a {FEE * 100}% interface fee that keeps this page running. Every fee is listed before you sign.</dd>
+            <dd>Network gas, the DEX or bridge fee shown in the quote, a {FEE * 100}% interface fee that keeps this page running, and LI.FI's own 0.25% routing fee. Every fee is listed in the quote before you sign.</dd>
             <dt>Which chains?</dt>
             <dd>Ethereum, Base, Arbitrum, Optimism and Polygon. Routes and quotes come from the LI.FI aggregation API.</dd>
           </dl>

@@ -14,7 +14,7 @@ or bridge on the same page.
 
 ## Fees
 The widget adds a 0.5 % interface fee (`feeConfig.fee = 0.005` in `src/config.js`), shown in the quote before the user
-signs. It is collected through the integrator id registered on the LI.FI partner portal.
+signs, next to LI.FI's own 0.25 % routing fee. It is collected through the integrator `multichain-swap-hub` registered on the LI.FI partner portal, paid to the integrator's EVM wallet.
 
 ## Run, test, build
 ```bash
